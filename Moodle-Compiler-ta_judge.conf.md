@@ -1,3 +1,19 @@
+## File architecture
+```txt
+.
+├── extract/ (generated)
+├── hw1.xlsx (generated)
+├── student.xlsx
+├── judge.py
+├── judge_resources/
+│   ├── answer/
+│   └── input/
+├── ta_judge.conf
+├── ta_judge.log (generated)
+├── ta_judge.py
+└── zip/
+```
+
 ## hw1
 ```conf
 [Config]
