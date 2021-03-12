@@ -27,9 +27,9 @@ DiffCommand = git diff --no-index --color-words {answer} {output}
 DeleteTempOutput = true
 AnswerDir = ./judge_resources/answer
 AnswerExtension = .out
-ExitOrLog = exit
-TotalScore = 110
-Timeout = 10
+ExitOrLog = log
+ScoreDict = {"0":"0","1":"30","2":"50","3":"60","4":"70","5":"75","6":"80","7":"85","8":"90","9":"95","10":"100","11":"105"}
+Timeout = 3
 
 [TaConfig]
 StudentList = student.xlsx
@@ -55,8 +55,8 @@ DiffCommand = git diff --no-index --color-words {answer} {output}
 DeleteTempOutput = true
 AnswerDir = ./judge_resources/answer
 AnswerExtension = .out
-ExitOrLog = exit
-TotalScore = 110
+ExitOrLog = log
+ScoreDict = {"0":"0","1":"30","2":"50","3":"60","4":"70","5":"75","6":"80","7":"85","8":"90","9":"95","10":"100","11":"105"}
 Timeout = 3
 
 [TaConfig]
@@ -84,7 +84,7 @@ DeleteTempOutput = true
 AnswerDir = ./judge_resources/answer
 AnswerExtension = .out
 ExitOrLog = log
-TotalScore = 130
+ScoreDict = {"0":"0","1":"30","2":"50","3":"60","4":"70","5":"75","6":"80","7":"85","8":"90","9":"95","10":"100","11":"105"}
 Timeout = 3
 
 [TaConfig]
