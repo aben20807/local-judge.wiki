@@ -1,5 +1,5 @@
 Tab and newline testing  
-[[TL;DR]](https://github.com/aben20807/local-judge/wiki/DiffCommand#delta)
+[[TL;DR --> delta]](https://github.com/aben20807/local-judge/wiki/DiffCommand#delta)
 
 ## git diff
 
