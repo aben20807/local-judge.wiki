@@ -3,8 +3,14 @@
 ## Step 1
 + Download the pack file, e.g., `drive-download-20200916T141657Z-001.zip`, of all submitted files from moodle
 + Unzip it and rename the output directory to `zip` and put it into a wrap folder, e.g., `compiler_hw3/`
-+ Download student's name and ID from moodle's score system to `student.xlsx`
++ Download student's name and ID from moodle's score system to `student.xlsx`, which has two columns: Name and StudentID
   + For example:
+    |名字|學號|
+    |-|-|
+    |王小明|F12345678|
+    |陳小美|F12345679|
+    |...|...|
+    |吳小華|F22345678|
 
 ## Step 2
 + Prepare the inputs and answers and put them into a folder named `judge_resources/`
