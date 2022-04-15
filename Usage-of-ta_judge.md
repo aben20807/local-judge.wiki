@@ -26,6 +26,7 @@ $ pip install local-judge[ta]
 
 ## Step 4
 + Download the config file to wrap folder
++ Note that you may need to modify some fields, e.g., the file extension, before judgement.
 ```bash
 $ curl -L https://raw.githubusercontent.com/aben20807/local-judge/master/configs/hw3_ta_judge.conf > ./ta_judge.conf
 ```
