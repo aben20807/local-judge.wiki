@@ -20,16 +20,17 @@
 BuildCommand = make clean && make
 Executable = myscanner
 RunCommand = ./myscanner < {input} > {output}
-Inputs = ./judge_resources/input/*.go
+Inputs = input/*.go
 TempOutputDir = /tmp/output
 DiffCommand = git diff --no-index --color-words {answer} {output}
-# DiffCommand = colordiff -y {answer} {output}
-DeleteTempOutput = true
-AnswerDir = ./judge_resources/answer
+# DiffCommand = diff -y
+DeleteTempOutput = false
+AnswerDir = answer
 AnswerExtension = .out
-ExitOrLog = log
-ScoreDict = {"0":"0","1":"30","2":"50","3":"60","4":"70","5":"75","6":"80","7":"85","8":"90","9":"95","10":"100","11":"105"}
-Timeout = 3
+ExitOrLog = exit
+ScoreDict = {"0":"0","1":"10","2":"20","3":"30","4":"40","5":"50","6":"60","7":"70","8":"80","9":"90","10":"100","11":"110"}
+TotalScore = 110
+Timeout = 10
 
 [TaConfig]
 StudentList = student.xlsx
