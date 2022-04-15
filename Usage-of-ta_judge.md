@@ -20,7 +20,7 @@
 ```bash
 $ virtualenv --python python3.6 env
 $ source env/bin/activate
-$ pip install openpyxl rarfile local-judge[ta]
+$ pip install local-judge[ta]
 ```
 + Remember to install dependency packages, e.g, flex, bison, default-jdk
 
